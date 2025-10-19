@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model artifacts (optional)
+models/
+*.pkl
+*.pt
+*.h5
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary or large data
+*.zip
+*.log
